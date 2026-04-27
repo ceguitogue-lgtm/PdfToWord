@@ -1,0 +1,14 @@
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\PdfToWord.exe
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\PdfToWord.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\PdfToWord.deps.json
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\PdfToWord.runtimeconfig.json
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\PdfToWord.pdb
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\DocumentFormat.OpenXml.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\DocumentFormat.OpenXml.Framework.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\UglyToad.PdfPig.Core.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\UglyToad.PdfPig.DocumentLayoutAnalysis.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\UglyToad.PdfPig.Fonts.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\UglyToad.PdfPig.Package.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\UglyToad.PdfPig.Tokenization.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\UglyToad.PdfPig.Tokens.dll
+C:\Users\c-sar\OneDrive\Documents\Prueba\PdfToWord\publish\UglyToad.PdfPig.dll

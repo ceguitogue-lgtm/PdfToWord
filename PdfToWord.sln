@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PdfToWord", "PdfToWord.csproj", "{474FD05E-D3FD-6BCC-38AD-7930CF53C62F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{474FD05E-D3FD-6BCC-38AD-7930CF53C62F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{474FD05E-D3FD-6BCC-38AD-7930CF53C62F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{474FD05E-D3FD-6BCC-38AD-7930CF53C62F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{474FD05E-D3FD-6BCC-38AD-7930CF53C62F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ED9CACAB-F729-4A3B-BF07-329D0B1AA3C2}
+	EndGlobalSection
+EndGlobal

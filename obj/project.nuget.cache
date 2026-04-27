@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "hIuPod7sq+0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\c-sar\\OneDrive\\Documents\\Prueba\\PdfToWord\\PdfToWord.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\c-sar\\.nuget\\packages\\documentformat.openxml\\3.2.0\\documentformat.openxml.3.2.0.nupkg.sha512",
+    "C:\\Users\\c-sar\\.nuget\\packages\\documentformat.openxml.framework\\3.2.0\\documentformat.openxml.framework.3.2.0.nupkg.sha512",
+    "C:\\Users\\c-sar\\.nuget\\packages\\pdfpig\\0.1.9\\pdfpig.0.1.9.nupkg.sha512"
+  ],
+  "logs": []
+}
